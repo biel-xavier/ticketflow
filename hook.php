@@ -25,28 +25,6 @@ function plugin_ticketflow_profileUpdate($profiles_id) {
 }
 
 function plugin_ticketflow_install() {
-    // Registra os direitos no core (metadados) e aplica defaults nos perfis existentes
-    // $rights = plugin_ticketflow_getRights();
-
-    // // Garante que os campos de direitos existam no core
-    // foreach ($rights as $r) {
-    //     // ProfileRight::addProfileRights aceita um array de names (interno)
-    //     // Alguns GLPIs esperam outro comportamento, mas essa chamada é segura
-    //     ProfileRight::addProfileRights([$r['field']]);
-    // }
-
-    // // Valores padrão para novos perfis / perfis existentes
-    // $defaults = [
-    //     'plugin_ticketflow_read'   => READ,
-    //     'plugin_ticketflow_update' => 0,
-    //     'plugin_ticketflow_delete' => 0,
-    // ];
-
-    // $profile = new Profile();
-    // $profiles = $profile->find();
-    // foreach ($profiles as $p) {
-    //     ProfileRight::updateProfileRights((int)$p['id'], $defaults);
-    // }
 
     return true;
 }

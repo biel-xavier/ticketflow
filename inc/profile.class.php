@@ -26,7 +26,7 @@ class PluginTicketflowProfile extends Profile
         return [
             [
                 'itemtype' => 'PluginTicketflowFlow',
-                'field' => 'plugin_ticketflow_flowmanager',
+                'field' => 'plugin_ticketflow_flows',
                 'label' => __('Flow Manager', 'ticketflow')
             ]
         ];
